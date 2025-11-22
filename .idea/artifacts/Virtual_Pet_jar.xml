@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Virtual Pet:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Virtual_Pet_jar</output-path>
+    <root id="archive" name="Virtual Pet.jar">
+      <element id="module-output" name="Virtual Pet" />
+    </root>
+  </artifact>
+</component>
